@@ -1,7 +1,18 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #fafafa;
+    min-height: 100vh;
+
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cdefs%3E%3CradialGradient id='h' cx='30%25' cy='20%25' r='85%25'%3E%3Cstop stop-color='%23fff0f6'/%3E%3Cstop offset='.4' stop-color='%23ffa4c9'/%3E%3Cstop offset='1' stop-color='%23d94b87'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cg transform='translate(35 25) rotate(-15)'%3E%3Cpath d='M0 5 C-22 -18 -35 8 0 30 C35 8 22 -18 0 5Z' fill='url(%23h)'/%3E%3C/g%3E%3Cg transform='translate(115 105) rotate(20) scale(.7)'%3E%3Cpath d='M0 5 C-22 -18 -35 8 0 30 C35 8 22 -18 0 5Z' fill='url(%23h)'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(135deg,
+            #ffd6e8,
+            #e8d9ff,
+            #d9e4ff,
+            #ffe5c5);
+
+    background-repeat: repeat, no-repeat;
+    background-attachment: fixed;
 }
 
 .topbar {
@@ -146,6 +157,7 @@ body {
     text-align: right;
     font-size: 22px;
 }
+
 .controls {
     display: flex;
     flex-wrap: wrap;
