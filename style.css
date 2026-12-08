@@ -1,7 +1,15 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #fafafa;
+    min-height: 100vh;
+
+    background: linear-gradient(135deg,
+            #ffd6e8,
+            #e8d9ff,
+            #d9e4ff,
+            #ffe5c5);
+
+    background-attachment: fixed;
 }
 
 .topbar {
@@ -146,6 +154,7 @@ body {
     text-align: right;
     font-size: 22px;
 }
+
 .controls {
     display: flex;
     flex-wrap: wrap;
